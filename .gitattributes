@@ -1,0 +1,15 @@
+[attr]lfs filter=lfs diff=lfs merge=binary -text
+
+# 3D Models and Environment Maps (HDRIs)
+*.glb lfs
+*.hdr lfs
+
+# Additional 3D & texture formats (optional, but recommended)
+*.gltf lfs
+*.fbx lfs
+*.obj lfs
+*.tga lfs
+*.png lfs
+*.jpg lfs
+*.jpeg lfs
+*.webp lfs
